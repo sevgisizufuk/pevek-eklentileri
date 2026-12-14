@@ -1,1 +1,22 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
+        "fileHash": "sha256-d61aa41b26ffd7b036b085470e336083af62955635c560bd01c6e669a7331c98",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
+        "fileSize": 132382,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sevgisizufuk"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Ddizi",
+        "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/Ddizi.cs3",
+        "name": "Ddizi"
+    }
+]
