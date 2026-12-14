@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sevgisizuf
 ## Siteler
 - **4kDizi** — https://www.4kdizi.com
 - **Ddizi** — https://www.ddizi.tel
+- **Kanal D** — https://www.kanald.com.tr
 
 ## Paketler
 - **türk dizileri**: ddizi

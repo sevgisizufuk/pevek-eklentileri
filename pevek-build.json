@@ -1,13 +1,14 @@
 {
-  "builtAt": "2026-12-14T23:28:16.615Z",
+  "builtAt": "2026-12-14T23:32:45.821Z",
   "repo": "sevgisizufuk/pevek-eklentileri",
-  "sites": 2,
+  "sites": 3,
   "bundles": 1,
   "cloudstreamModules": [
     "P4kDizi",
     "Ddizi",
+    "KanalD",
     "TurkDizileriPaket"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 3,
   "errors": []
 }
