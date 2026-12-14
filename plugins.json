@@ -67,29 +67,5 @@
         "description": "4kDizi (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/P4kDizi.cs3",
         "name": "P4kDizi"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
-        "fileHash": "sha256-7621d7f06aabb3ce55b7c102b270fa1064bb821d4fc75ca3368625eb2b38ded5",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
-        "fileSize": 132537,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "sevgisizufuk"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Anime",
-            "Movie",
-            "Live",
-            "Documentary"
-        ],
-        "version": 12001,
-        "internalName": "TurkDizileriPaket",
-        "description": "1 siteli paket: Ddizi",
-        "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/TurkDizileriPaket.cs3",
-        "name": "TurkDizileriPaket"
     }
 ]
