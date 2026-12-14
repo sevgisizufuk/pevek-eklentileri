@@ -24,6 +24,26 @@
         "name": "Ddizi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
+        "fileHash": "sha256-1e4c41f6e94be51d26e24398277f8f689f2040622cb652f2734a71a453e2fcda",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
+        "fileSize": 132342,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sevgisizufuk"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "P4kDizi",
+        "description": "4kDizi (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/P4kDizi.cs3",
+        "name": "P4kDizi"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
         "fileHash": "sha256-7621d7f06aabb3ce55b7c102b270fa1064bb821d4fc75ca3368625eb2b38ded5",
         "apiVersion": 1,
