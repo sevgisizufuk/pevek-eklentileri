@@ -4,9 +4,9 @@
   "name": "Ddizi",
   "mainUrl": "https://www.ddizi.tel",
   "lang": "tr",
-  "types": ["TvSeries", "Anime", "Movie", "Live"],
+  "types": ["TvSeries", "Anime", "Movie", "Live", "Documentary", "Music"],
   "iconUrl": "",
-  "version": 7,
+  "version": 9,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/",
