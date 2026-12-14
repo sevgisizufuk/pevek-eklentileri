@@ -25,19 +25,23 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
-        "fileHash": "sha256-1e4c41f6e94be51d26e24398277f8f689f2040622cb652f2734a71a453e2fcda",
+        "fileHash": "sha256-56b4e6c8b0cf013160102e85e4a9b3786b414bb60de753e2d44ba09a26ecaa5b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
-        "fileSize": 132342,
+        "fileSize": 132378,
         "status": 1,
         "language": "tr",
         "authors": [
             "sevgisizufuk"
         ],
         "tvTypes": [
-            "TvSeries"
+            "Movie",
+            "Anime",
+            "TvSeries",
+            "Documentary",
+            "Live"
         ],
-        "version": 12001,
+        "version": 12008,
         "internalName": "P4kDizi",
         "description": "4kDizi (4kdizi.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/P4kDizi.cs3",
