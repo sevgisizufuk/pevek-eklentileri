@@ -8,9 +8,10 @@
       "id": "ddizi",
       "name": "Ddizi",
       "description": "ddizi.tel — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.6",
       "author": "sevgisizufuk",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
       "filename": "providers/ddizi.js",
