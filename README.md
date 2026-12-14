@@ -12,3 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sevgisizuf
 ## Siteler
 - **Ddizi** — https://www.ddizi.tel
 
+## Paketler
+- **türk dizileri**: ddizi
