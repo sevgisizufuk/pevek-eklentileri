@@ -13,6 +13,3 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - 4kDizi — https://www.4kdizi.com
 - Ddizi — https://www.ddizi.tel
 - Kanal D — https://www.kanald.com.tr
-
-## Paketler
-- türk dizileri: ddizi
