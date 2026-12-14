@@ -11,3 +11,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (1)
 - Ddizi — https://www.ddizi.tel
+
+## Paketler
+- türk dizileri: ddizi
