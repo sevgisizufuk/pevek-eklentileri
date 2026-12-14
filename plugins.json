@@ -24,6 +24,27 @@
         "name": "Ddizi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=kanald.com.tr&sz=128",
+        "fileHash": "sha256-4ddce961f40de7f18bc3216d24a2b212083861d4180363685a6f1a22265a9a04",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
+        "fileSize": 132828,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "sevgisizufuk"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12002,
+        "internalName": "KanalD",
+        "description": "Kanal D (kanald.com.tr) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/KanalD.cs3",
+        "name": "KanalD"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
         "fileHash": "sha256-56b4e6c8b0cf013160102e85e4a9b3786b414bb60de753e2d44ba09a26ecaa5b",
         "apiVersion": 1,
