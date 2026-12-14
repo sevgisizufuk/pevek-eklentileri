@@ -4,9 +4,9 @@
   "name": "4kDizi",
   "mainUrl": "https://www.4kdizi.com",
   "lang": "tr",
-  "types": ["TvSeries"],
+  "types": ["Movie", "Anime", "TvSeries", "Documentary", "Live", "Music"],
   "iconUrl": "",
-  "version": 1,
+  "version": 8,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama?q={query}",
