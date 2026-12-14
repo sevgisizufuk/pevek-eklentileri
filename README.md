@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/sevgisizufuk/p
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
+- **4kDizi** — https://www.4kdizi.com
 - **Ddizi** — https://www.ddizi.tel
 
 ## Paketler
