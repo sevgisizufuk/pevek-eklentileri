@@ -6,7 +6,7 @@
   "lang": "tr",
   "types": ["TvSeries", "Anime", "Movie", "Live"],
   "iconUrl": "",
-  "version": 6,
+  "version": 7,
   "headers": {},
   "search": {
     "url": "{mainUrl}/arama/",
@@ -78,7 +78,7 @@
     "followDepth": 2,
     "referer": null,
     "useExtractors": true,
-    "capturedHosts": [],
+    "capturedHosts": ["fonts.googleapis.com"],
     "ajax": []
   },
   "nuvio": {
