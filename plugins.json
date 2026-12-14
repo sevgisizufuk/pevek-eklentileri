@@ -1,19 +1,23 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
-        "fileHash": "sha256-d61aa41b26ffd7b036b085470e336083af62955635c560bd01c6e669a7331c98",
+        "fileHash": "sha256-537e1a811ff758946f71360112d717c8eae2d2898d68a441239e19720fa02bd3",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
-        "fileSize": 132382,
+        "fileSize": 132450,
         "status": 1,
         "language": "tr",
         "authors": [
             "sevgisizufuk"
         ],
         "tvTypes": [
-            "TvSeries"
+            "TvSeries",
+            "Anime",
+            "Movie",
+            "Live",
+            "Documentary"
         ],
-        "version": 12001,
+        "version": 12009,
         "internalName": "Ddizi",
         "description": "Ddizi (ddizi.tel) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/Ddizi.cs3",
